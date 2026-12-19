@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 
 .vercel
+
+.env
+toys_eCommerce.cart.json
