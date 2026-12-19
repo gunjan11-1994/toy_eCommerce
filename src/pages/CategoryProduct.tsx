@@ -14,7 +14,7 @@ import Loader from "../components/Loader/Loader";
 function CategoryProduct() {
   const { category } = useParams<{ category: string }>();
 
-  const { data: toys, loading } = useFetch<Toy>("http://localhost:3000/toys");
+  const { data: toys, loading } = useFetch<Toy>("/api/toys");
 
   const [filters, setFilters] = useState<FilterState>({
     inStock: false,

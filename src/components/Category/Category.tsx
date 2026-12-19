@@ -13,7 +13,7 @@ import Loader from "../Loader/Loader";
 
 function CategorySection() {
   const { data: categories, loading } = useFetch<CategoryData>(
-    "http://localhost:3000/categories",
+    "/api/categories",
   );
 
   const navigate = useNavigate();
