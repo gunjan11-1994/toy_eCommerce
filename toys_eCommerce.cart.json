@@ -1,0 +1,166 @@
+[{
+  "_id": {
+    "$oid": "6ae49145b2cb564d4c248e82"
+  },
+  "name": "Wooden Shape Puzzle",
+  "price": 580,
+  "material": "wooden",
+  "category": "wooden-wonders",
+  "image": "/categoryToys/wooden5.jpg",
+  "stock": 2,
+  "description": "A wooden shape puzzle that makes learning shapes fun and interactive.",
+  "rating": 5,
+  "addedOn": "2026-04-18",
+  "favorite": false,
+  "quantity": 1,
+  "toyId": 12,
+  "userId": "1787824859939",
+  "id": 31
+},
+{
+  "_id": {
+    "$oid": "6ae49145b2cb564d4c248e83"
+  },
+  "name": "Wooden Animal Set",
+  "price": 850,
+  "material": "wooden",
+  "category": "wooden-wonders",
+  "image": "/categoryToys/wooden2.jpg",
+  "stock": 3,
+  "description": "A delightful wooden animal set for creative and imaginative play.",
+  "rating": 5,
+  "addedOn": "2026-04-22",
+  "quantity": 1,
+  "toyId": 13,
+  "userId": "1787824859939",
+  "id": 32
+},
+{
+  "_id": {
+    "$oid": "6ae49145b2cb564d4c248e84"
+  },
+  "name": "Princess Doll",
+  "price": 850,
+  "material": "Plastic",
+  "category": "Avengers",
+  "image": "/categoryToys/doll1.jpg",
+  "stock": 5,
+  "description": "A lovely princess doll that inspires imaginative stories and pretend play.",
+  "rating": 5,
+  "addedOn": "2026-06-04",
+  "favorite": false,
+  "quantity": 1,
+  "toyId": 26,
+  "userId": 1,
+  "id": 35
+},
+{
+  "_id": {
+    "$oid": "6ae49145b2cb564d4c248e85"
+  },
+  "id": 30,
+  "name": "Fairy Doll",
+  "price": 790,
+  "material": "Plastic",
+  "category": "Avengers",
+  "image": "/categoryToys/doll5.jpg",
+  "stock": 2,
+  "description": "A magical fairy doll that encourages creative stories and imaginative play.",
+  "rating": 5,
+  "addedOn": "2026-06-18",
+  "favorite": true,
+  "quantity": null
+},
+{
+  "_id": {
+    "$oid": "6ae49145b2cb564d4c248e86"
+  },
+  "id": 27,
+  "name": "Little Baby Doll",
+  "price": 720,
+  "material": "Plastic",
+  "category": "Avengers",
+  "image": "/categoryToys/doll2.jpg",
+  "stock": 4,
+  "description": "A sweet baby doll designed for caring, pretend play, and imagination.",
+  "rating": 4,
+  "addedOn": "2026-06-08",
+  "favorite": true,
+  "quantity": 1
+},
+{
+  "_id": {
+    "$oid": "6ae49145b2cb564d4c248e87"
+  },
+  "name": "Pull Along Duck",
+  "price": 480,
+  "material": "wooden",
+  "category": "pull-toys",
+  "image": "/categoryToys/duck.jpg",
+  "stock": 5,
+  "description": "A charming wooden duck that makes playtime fun and encourages movement.",
+  "rating": 4,
+  "addedOn": "2026-03-14",
+  "favorite": true,
+  "toyId": 2,
+  "userId": "sAT9TwN",
+  "quantity": 1,
+  "id": 36
+},
+{
+  "_id": {
+    "$oid": "6ae49145b2cb564d4c248e88"
+  },
+  "name": "Travel Activity Book",
+  "price": 380,
+  "material": "Woolen",
+  "category": "travel-treasures",
+  "image": "/categoryToys/travel3.jpg",
+  "stock": 3,
+  "description": "An engaging activity book designed to keep children busy during journeys.",
+  "rating": 5,
+  "addedOn": "2026-04-05",
+  "favorite": false,
+  "toyId": 8,
+  "userId": "1791800643017",
+  "quantity": 1,
+  "id": 37
+},
+{
+  "_id": {
+    "$oid": "6ae49145b2cb564d4c248e89"
+  },
+  "name": "Fairy Doll",
+  "price": 790,
+  "material": "Plastic",
+  "category": "Avengers",
+  "image": "/categoryToys/doll5.jpg",
+  "stock": 2,
+  "description": "A magical fairy doll that encourages creative stories and imaginative play.",
+  "rating": 5,
+  "addedOn": "2026-06-18",
+  "favorite": true,
+  "toyId": 30,
+  "userId": "1791800643017",
+  "quantity": 1,
+  "id": 38
+},
+{
+  "_id": {
+    "$oid": "6ae49145b2cb564d4c248e8a"
+  },
+  "name": "Superhero Figure",
+  "price": 680,
+  "material": "Plastic",
+  "category": "Avengers",
+  "image": "/categoryToys/doll3.jpg",
+  "stock": 3,
+  "description": "A fun superhero figure that brings action-packed imaginative play to children.",
+  "rating": 5,
+  "addedOn": "2026-06-11",
+  "favorite": false,
+  "toyId": 28,
+  "userId": "1791800643017",
+  "quantity": 1,
+  "id": 39
+}]
